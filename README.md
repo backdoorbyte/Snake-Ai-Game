@@ -5,6 +5,9 @@ This project implements a self-learning Snake AI that learns to play the classic
 Instead of being manually programmed, the snake improves its behavior across generations by evolving better neural network weights based on fitness performance.
 
 ---
+## 🎮 Demo
+
+![Snake AI Demo](snake.gif)
 
 ## 🚀 Features
 
